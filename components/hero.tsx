@@ -34,19 +34,18 @@ export function Hero() {
           <p className="text-sm text-muted-foreground">Monte Cristo y Arroyito, Córdoba. Enviamos a todo el país.</p>
         </div>
 
-        <figure className="flex flex-col gap-3 md:col-span-7">
+        <div className="md:col-span-7">
           <div className="chamfer chamfer-lg relative aspect-[16/10] overflow-hidden bg-muted">
             <Image
-              src="/images/hero.jpg"
-              alt="Tres productores junto a una rastra de discos Distrimaq recién entregada"
+              src="/images/hero-tractor.png"
+              alt="Tractor sembrando en un campo de Córdoba al atardecer"
               fill
               priority
               sizes="(min-width: 768px) 58vw, 100vw"
               className="object-cover"
             />
           </div>
-          <figcaption className="text-sm text-muted-foreground">Entrega de una rastra de discos Distrimaq.</figcaption>
-        </figure>
+        </div>
       </div>
     </section>
   )
