@@ -12,8 +12,8 @@ export function About() {
       <div className="mx-auto grid max-w-6xl gap-12 px-4 md:grid-cols-2 md:items-center">
         <div className="relative aspect-[4/5] overflow-hidden rounded-md md:aspect-[4/5]">
           <Image
-            src="/images/familia.png"
-            alt="La familia Peyfa junto a una máquina en el predio de Monte Cristo"
+            src="/images/nosotros.jpg"
+            alt="Los dueños de Peyfa con una gorra de la marca frente al predio"
             fill
             sizes="(min-width: 768px) 50vw, 100vw"
             className="object-cover"
