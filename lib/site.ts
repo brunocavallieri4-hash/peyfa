@@ -75,10 +75,10 @@ export const BRANCHES = [
 ]
 
 export const DELIVERIES = [
-  { src: '/images/entrega-1.jpg', caption: 'Nueva entrega · Sembradora Apache 5400 Max', place: 'Monte Cristo' },
-  { src: '/images/entrega-2.jpg', caption: 'Gracias por confiar · Pala cargadora Lonking', place: 'Arroyito' },
-  { src: '/images/entrega-3.jpg', caption: 'Nueva entrega · Autoelevador Lonking', place: 'Río Primero' },
-  { src: '/images/entrega-4.jpg', caption: 'Nueva entrega · Rastra de discos Distrimaq', place: 'Santa Rosa de Río Primero' },
+  { src: '/images/entrega-1.jpg', caption: 'Sembradora Apache 5400 Max', place: 'Monte Cristo' },
+  { src: '/images/entrega-2.jpg', caption: 'Pala cargadora Lonking', place: 'Arroyito' },
+  { src: '/images/entrega-3.jpg', caption: 'Autoelevador Lonking', place: 'Río Primero' },
+  { src: '/images/entrega-4.jpg', caption: 'Rastra de discos Distrimaq', place: 'Santa Rosa de Río Primero' },
 ]
 
 export function whatsappLink(message: string) {

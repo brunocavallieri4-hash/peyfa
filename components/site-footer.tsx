@@ -3,7 +3,7 @@ import { SITE } from '@/lib/site'
 
 export function SiteFooter() {
   return (
-    <footer className="furrows text-ink-foreground">
+    <footer className="bg-ink text-ink-foreground">
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-12 pb-28 md:flex-row md:justify-between md:pb-12">
         <div className="flex flex-col gap-4">
           <Logo />
