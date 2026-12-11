@@ -4,41 +4,35 @@ import { DELIVERIES, SITE } from '@/lib/site'
 
 export function Deliveries() {
   return (
-    <section id="entregas" className="bg-background py-20 md:py-28">
+    <section id="entregas" className="bg-background py-20 md:py-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-          <div className="flex flex-col gap-4">
-            <p className="font-heading text-sm font-extrabold uppercase tracking-[0.2em] text-accent">Entregas reales</p>
-            <h2 className="max-w-xl font-heading text-4xl font-black uppercase leading-none tracking-tight text-balance text-primary md:text-5xl">
-              Productores que ya confiaron en nosotros
-            </h2>
-          </div>
+        <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <h2 className="max-w-xl font-heading text-4xl font-bold leading-tight tracking-tight text-balance text-primary">
+            Productores que ya confiaron en nosotros
+          </h2>
           <a
             href={SITE.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-fit items-center gap-2 font-heading text-sm font-extrabold uppercase tracking-wide text-primary hover:text-accent"
+            className="inline-flex w-fit items-center gap-2 font-heading text-sm font-semibold text-primary underline-offset-4 hover:underline"
           >
             <Instagram className="size-5" aria-hidden />
-            Ver más en @peyfa_
+            Más entregas en @peyfa_
           </a>
         </div>
 
-        <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+        <ul className="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4">
           {DELIVERIES.map((d) => (
             <li key={d.src}>
-              <figure className="group flex flex-col gap-3">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-muted">
+              <figure className="flex flex-col gap-3">
+                <div className="chamfer relative aspect-[4/5] overflow-hidden bg-muted">
                   <Image
                     src={d.src}
                     alt={`${d.caption} en ${d.place}`}
                     fill
                     sizes="(min-width: 768px) 25vw, 50vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover"
                   />
-                  <span className="absolute left-2 top-2 rounded-sm bg-accent px-2 py-1 font-heading text-[11px] font-extrabold uppercase tracking-wide text-accent-foreground">
-                    Nueva entrega
-                  </span>
                 </div>
                 <figcaption className="flex flex-col gap-0.5">
                   <span className="text-sm font-semibold text-foreground">{d.caption}</span>

@@ -19,7 +19,7 @@ const jsonLd = {
     url: SITE.url,
     telephone: `+${SITE.whatsapp}`,
     email: SITE.email,
-    image: `${SITE.url}/images/hero.png`,
+    image: `${SITE.url}/images/hero.jpg`,
     address: {
       '@type': 'PostalAddress',
       addressLocality: b.name,

@@ -10,7 +10,7 @@ export function About() {
   return (
     <section id="nosotros" className="bg-background py-20 md:py-28">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 md:grid-cols-2 md:items-center">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-md md:aspect-[4/5]">
+        <div className="chamfer chamfer-lg relative aspect-[4/5] overflow-hidden">
           <Image
             src="/images/nosotros.jpg"
             alt="Los dueños de Peyfa con una gorra de la marca frente al predio"
@@ -21,8 +21,7 @@ export function About() {
         </div>
 
         <div className="flex flex-col gap-6">
-          <p className="font-heading text-sm font-extrabold uppercase tracking-[0.2em] text-accent">Quiénes somos</p>
-          <h2 className="font-heading text-4xl font-black uppercase leading-none tracking-tight text-balance text-primary md:text-5xl">
+          <h2 className="font-heading text-4xl font-bold leading-tight tracking-tight text-balance text-primary">
             También somos productores. Vivimos lo mismo que vos.
           </h2>
           <p className="leading-relaxed text-muted-foreground text-pretty">
@@ -37,7 +36,7 @@ export function About() {
           <ul className="mt-2 grid gap-4 sm:grid-cols-3">
             {VALUES.map((v) => (
               <li key={v.title} className="flex flex-col gap-2 border-t-4 border-primary pt-4">
-                <h3 className="font-heading text-lg font-extrabold uppercase text-primary">{v.title}</h3>
+                <h3 className="font-heading text-lg font-semibold text-primary">{v.title}</h3>
                 <p className="text-sm leading-relaxed text-muted-foreground">{v.text}</p>
               </li>
             ))}

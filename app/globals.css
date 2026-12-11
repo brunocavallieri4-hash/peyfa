@@ -6,31 +6,31 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0b1a30;
+  --foreground: #1b2340;
   --card: #ffffff;
-  --card-foreground: #0b1a30;
+  --card-foreground: #1b2340;
   --popover: #ffffff;
-  --popover-foreground: #0b1a30;
-  --primary: #12305a;
+  --popover-foreground: #1b2340;
+  --primary: #1b2340;
   --primary-foreground: #ffffff;
-  --secondary: #eef1f5;
-  --secondary-foreground: #0b1a30;
-  --muted: #eef1f5;
-  --muted-foreground: #4a5870;
+  --secondary: #f1f2f4;
+  --secondary-foreground: #1b2340;
+  --muted: #f1f2f4;
+  --muted-foreground: #555e70;
   --accent: #c8102e;
   --accent-foreground: #ffffff;
   --destructive: #c8102e;
-  --border: #d9dee6;
-  --input: #c9d0da;
+  --border: #d5d8de;
+  --input: #c3c8d1;
   --ring: #c8102e;
-  --ink: #0b1a30;
+  --ink: #1b2340;
   --ink-foreground: #ffffff;
-  --radius: 0.375rem;
+  --radius: 0.125rem;
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
-  --font-heading: var(--font-archivo), ui-sans-serif, system-ui;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui;
+  --font-heading: var(--font-saira), ui-sans-serif, system-ui;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -68,35 +68,21 @@
   }
 }
 
-/* Textura de surcos de campo para los fondos oscuros */
-.furrows {
-  background-color: var(--ink);
-  background-image: repeating-linear-gradient(
-    -62deg,
-    rgb(255 255 255 / 0.035) 0 2px,
-    transparent 2px 18px
-  );
+/* Esquinas cortadas a 45°, tomadas del isotipo PF */
+.chamfer {
+  --c: 10px;
+  clip-path: polygon(var(--c) 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%, 0 var(--c));
 }
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.chamfer-lg {
+  --c: 28px;
 }
-
-.rise {
-  animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+.chamfer:focus-visible {
+  clip-path: none;
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .rise {
-    animation: none;
-  }
   html {
     scroll-behavior: auto;
   }

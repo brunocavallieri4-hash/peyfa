@@ -1,11 +1,11 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Archivo, Inter } from 'next/font/google'
+import { Saira, Source_Sans_3 } from 'next/font/google'
 import { SITE } from '@/lib/site'
 import './globals.css'
 
-const archivo = Archivo({ subsets: ['latin'], weight: ['600', '800', '900'], variable: '--font-archivo' })
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const saira = Saira({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-saira' })
+const sourceSans = Source_Sans_3({ subsets: ['latin'], variable: '--font-source-sans' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: 'Peyfa Maquinarias | También somos productores',
     description: 'Maquinaria agrícola con la cercanía de una empresa familiar. Pedí tu cotización.',
-    images: [{ url: '/images/hero.png', width: 1200, height: 800, alt: 'Tractor trabajando en un campo de Córdoba' }],
+    images: [{ url: '/images/hero.jpg', width: 1600, height: 1003, alt: "Entrega de una rastra de discos en el campo" }],
   },
   generator: 'v0.app',
   icons: {
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#0b1a30',
+  themeColor: '#1b2340',
   width: 'device-width',
   initialScale: 1,
 }
@@ -59,7 +59,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es-AR" className={`${archivo.variable} ${inter.variable} bg-background`}>
+    <html lang="es-AR" className={`${saira.variable} ${sourceSans.variable} bg-background`}>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
