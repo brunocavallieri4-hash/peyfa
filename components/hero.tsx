@@ -27,8 +27,8 @@ export function Hero() {
         </h1>
 
         <p className="rise max-w-xl text-lg leading-relaxed text-ink-foreground/85 text-pretty [animation-delay:160ms]">
-          Somos una empresa familiar de Córdoba. Te asesoramos, te vendemos y te acompañamos con servicio técnico,
-          hablando directo con los dueños.
+          Sembradoras, palas cargadoras, neumáticos, tolvas y cabezales de marcas como Apache, Lonking, Pirelli y
+          Geronzi. Contanos qué necesitás y te pasamos precio.
         </p>
 
         <div className="rise flex flex-col gap-3 [animation-delay:240ms] sm:flex-row">

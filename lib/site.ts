@@ -54,7 +54,7 @@ export const BRANDS = [
   'Rossmet',
   'Comofra',
   'Tatu Marchesan',
-  'Distrimag',
+  'Distrimaq',
   'Syra',
   'Vencetudo',
 ]
